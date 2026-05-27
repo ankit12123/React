@@ -1,0 +1,13 @@
+.logo{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    background-image:  url("images1.png");
+    background-size: cover;
+    opacity: 0.4;
+    position: relative;
+    top: -50px;
+
+     margin: 0 auto -35px auto;
+
+}

@@ -1,0 +1,62 @@
+.btn{
+    display: block;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    padding: 10px 35px;
+    background-color: blue;
+   
+}
+.calBtnRED{
+    background-color: #f55650;
+    height: 50px;
+    width: 60px;
+    color: white;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 500;
+    border: none;
+    
+    
+}
+.calBtnYELLOW{
+    background-color: #f8c211;
+    height: 50px;
+    color: white;
+    width: 60px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 500;
+    border: none;
+}
+.calBtnGREEN{
+    background-color: #11d479;
+    color: white;
+    height: 50px;
+    width: 60px;
+    border-radius: 9px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    border: none;
+}
+.calBtnNUMBERS{
+    background-color: #171649;
+    color: white;
+    height: 50px;
+    width: 60px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 500;
+    border: none;
+}
+.calBtnNUMBERSZERO{
+    background-color: #171649;
+    color: white;
+    height: 50px;
+    width: 130px;
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 500;
+    border: none;
+}

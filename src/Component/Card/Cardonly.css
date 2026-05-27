@@ -1,0 +1,68 @@
+#container1{
+    background-color: rgb(165, 165, 236);
+    width: 500px;
+    border-radius: 20px;
+    float: left;
+    margin-left: 50px;
+    margin-top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+      
+}
+#container2{
+    background-color: rgb(165, 165, 236);
+    width: 500px;
+    border-radius: 20px;
+    float: left;
+    margin-left: 50px;
+    margin-top: 164px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+      
+}
+#tempcontainer{
+    width: 100vw;
+    height: 100vh;
+    background-color: #6ae9c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+   
+}
+#tempcard{
+    
+    width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+}
+#calcontainer{
+    background-color: #574fc2;
+    height: 100vh;
+    width: 100%vh;
+    
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+}
+#calcard{
+    background-color: #050b42;
+    width: 320px;
+     display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-radius: 15px;
+    justify-content: center;
+    
+
+}

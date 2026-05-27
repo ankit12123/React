@@ -1,0 +1,28 @@
+.inp{
+    margin-bottom: 20px;
+    /* border-radius: 5px; */
+    padding: 10px ;
+    padding-right: 200px;
+    
+}
+.Input{
+   
+    padding: 20px;
+    border: 2px solid #dcdcdc;
+    border-radius: 10px;
+    
+}
+.calDisplay{
+height: 80px;
+width: 260px;
+background-color: #08025c;
+border-radius: 15px;
+font-size: 50px;
+color: white;
+margin-top: 20px;
+text-align: right;
+margin-right: 10px;
+
+
+}
+

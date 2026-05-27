@@ -1,0 +1,76 @@
+#container{
+    background-color: rgb(180, 180, 235);
+    width: 400px;
+    border-radius: 20px;
+    position: absolute;  
+    text-align: center; 
+    z-index: -1;
+    margin-top: 250px;
+    margin-left: 150px;
+    display: flex;
+    
+ 
+}
+
+#logoo{
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    background-image:  url("images1.png");
+    background-size: cover;
+    position: relative;
+    left: 150px;
+    top: -50px;   
+    opacity: 0.3;
+}
+#header{
+    text-align: center;
+    color: white;
+    
+}
+#content{
+    
+    justify-content: center;
+}
+#inp1{
+    margin-bottom: 20px;
+    border-radius: 5px;
+    height: 30px;
+    
+}
+#inp2{
+    border-radius: 5px;
+    height: 30px;
+}
+#text{
+    font-size: smaller;
+    color: white;
+    
+}
+#btn{
+    border-radius: 20px;
+    height: 30px;
+    width: 120px;
+    margin-left: 50px;
+    color: white;
+    background-color: blue;
+   
+}
+#para{
+    font-size: smaller;
+    color: white;
+   
+}
+#cotainer2{
+    height: 500px;
+    width: 400px;
+    background-color: rgb(180, 180, 235);
+    border-radius: 20px;
+    margin-top: 250px;
+    margin-left: 150px;
+    float: left;
+    display: flex;
+}
+#content2{
+    justify-content: center;
+}
